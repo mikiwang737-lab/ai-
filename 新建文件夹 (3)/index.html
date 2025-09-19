@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIDesc Generator - 跨境电商AI产品描述生成器</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AIDesc Generator</h1>
+            <h2>Instant, High-Converting Product Descriptions</h2>
+        </header>
+        
+        <div class="main-content">
+            <section class="form-section">
+                <h3>输入产品信息</h3>
+                <form id="description-form">
+                    <div>
+                        <label for="product-name">产品名称</label>
+                        <input type="text" id="product-name" name="product-name" placeholder="例如：便携式太阳能充电宝" required>
+                    </div>
+                    
+                    <div>
+                        <label for="product-keywords">产品关键词/核心卖点</label>
+                        <textarea id="product-keywords" name="product-keywords" placeholder="例如：10000mAh容量，太阳能充电，防水设计，LED照明，兼容所有智能手机" required></textarea>
+                    </div>
+                    
+                    <div>
+                        <label for="target-audience">目标受众</label>
+                        <input type="text" id="target-audience" name="target-audience" placeholder="例如：户外运动爱好者，旅行者" required>
+                    </div>
+                    
+                    <div>
+                        <label for="language">语言选择</label>
+                        <select id="language" name="language" required>
+                            <option value="english">英语</option>
+                            <option value="german">德语</option>
+                            <option value="french">法语</option>
+                            <option value="japanese">日语</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" id="generate-btn">生成产品描述</button>
+                </form>
+                
+                <div class="pricing-info">
+                    <strong>尝鲜价：¥5/次</strong> - 限时优惠，抢先体验AI产品描述生成服务！
+                </div>
+                
+                <div class="payment-info">
+                    点击生成后，将通过支付宝/Stripe完成安全支付。
+                </div>
+            </section>
+            
+            <section class="result-section">
+                <h3>生成结果</h3>
+                
+                <div class="success-message" id="success-message">
+                    <p>✅ 请求已提交成功！我们将尽快处理您的请求。</p>
+                </div>
+                
+                <div class="result-box">
+                    <div class="result-placeholder" id="result-placeholder">
+                        您的产品描述将在这里显示
+                    </div>
+                    <div id="result-content"></div>
+                </div>
+                
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <p>正在生成您的产品描述，请稍候...</p>
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>有任何问题或需要帮助？<a href="mailto:your-email@example.com" class="contact-link">联系我们</a></p>
+            <p>&copy; 2023 AIDesc Generator. 保留所有权利。</p>
+        </footer>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>
